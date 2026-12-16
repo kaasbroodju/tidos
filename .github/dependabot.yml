@@ -25,6 +25,11 @@ updates:
     directory: /examples/web_frameworks/angular
     schedule:
       interval: monthly
+    groups:
+      # Angular packages require exact matching versions, so update them together.
+      angular:
+        patterns:
+          - "@angular/*"
 
   - package-ecosystem: npm
     directory: /examples/web_frameworks/lit
