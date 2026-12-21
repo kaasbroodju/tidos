@@ -344,7 +344,7 @@ dependencies = [
  "http 1.5.0",
  "http-body 1.1.0",
  "http-body-util",
- "hyper 1.11.0",
+ "hyper 1.13.1",
  "hyper-util",
  "itoa",
  "matchit",
@@ -1545,13 +1545,12 @@ dependencies = [
 
 [[package]]
 name = "hyper"
-version = "1.11.0"
+version = "1.13.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d22053281f852e11534f5198498373cbb59295120a20771d90f7ed1897490a72"
+checksum = "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c"
 dependencies = [
  "atomic-waker",
  "bytes",
- "futures-channel",
  "futures-core",
  "http 1.5.0",
  "http-body 1.1.0",
@@ -1572,7 +1571,7 @@ dependencies = [
  "bytes",
  "http 1.5.0",
  "http-body 1.1.0",
- "hyper 1.11.0",
+ "hyper 1.13.1",
  "pin-project-lite",
  "tokio",
  "tower-service",
@@ -2964,7 +2963,7 @@ dependencies = [
  "fluent-langneg",
  "fluent-resmgr",
  "http-body-util",
- "hyper 1.11.0",
+ "hyper 1.13.1",
  "lazy_static",
  "rocket",
  "serde",
